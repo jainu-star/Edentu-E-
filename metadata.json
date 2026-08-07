@@ -1,0 +1,6 @@
+{
+  "name": "Edentu AI",
+  "description": "The 24/7 AI Tutor & Exam/Clinical Companion for Dental Students (BDS, MDS & Interns).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
